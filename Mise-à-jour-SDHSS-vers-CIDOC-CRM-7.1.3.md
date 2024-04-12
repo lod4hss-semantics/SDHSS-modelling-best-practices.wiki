@@ -1,0 +1,64 @@
+# SDHSS core
+## Compatibilité avec le CIDOC CRM 7 :
+L'ensemble des classes, propriétés et relations du CIDOC CRM 6.2 utilisées dans SDHSS existent dans le CIDOC CRM 7.1.x., aucune modification n'est requise.
+## Compatibilité avec les autres espaces de référence :
+### SDHSS Intellectual and Literary Life
+Aucune relation n'existe depuis SDHSS vers SDHSS int, l'espace de noms peut donc être supprimé sans crainte de la liste des espaces de référence de SDHSS.
+### FRBRoo
+Une seule relation existe depuis SDHSS vers FRBRoo :
+- frbroo:F28 Expression Creation rdfs:subclassOf sdh:C46 Intentional Expression
+
+Comme nous considérons que le FRBRoo n'est plus dans le domaine SDHSS, je propose de supprimer cette relation hiérarchique, cela permettrait de supprimer le FRBRoo (qui n'est pas compatible CIDOC CRM 7.1.2) des espaces de référence de SDHSS.
+
+### SDHSS CIDOC CRM supplement
+Trois relations existent depuis SDHSS vers CRM sup :
+- sdh:C41 Relative Location of a Physical Thing sdh:P16 at distance crm-sup:C13 Length
+- sdh:C52 Physical Set sdh:P66 was or is composed of object of type (was or is type of object present in) crm-sup:C4 Physical Human-Made Thing Type
+- sdh:C55 Physical Human-Made Thing Classification sdh:P73 classifies with (provides classification) crm-sup:C4 Physical Human-Made Thing Type
+
+Comme SDHSS est l'ontologie core du domaine SDHSS, je propose de transférer ces propriétés dans SDHSS CRM supplement, ce qui nous permettrait de supprimer ce dernier des espaces de référence de SDHSS.
+
+Ces modifications permettraient de ne conserver que le CIDOC CRM des espaces de référence de SDHSS et de gagner en cohérence dans la hiérarchie ontologique : CIDOC CRM > SDHSS > extensions SDHSS.
+
+# SDHSS Social, legal and economic life
+
+## Compatibilité avec le CIDOC CRM 7 :
+L'ensemble des classes, propriétés et relations du CIDOC CRM 6.2 utilisées dans SDHSS social existent dans le CIDOC CRM 7.1.x., aucune modification n'est requise.
+## Compatibilité avec les autres espaces de référence :
+### FRBRoo
+Aucune relation n'existe entre FRBRoo et SDHSS soc, FRBRoo peut être supprimé sans crainte de la liste des espaces de référence de SDHSS social.
+### SDHSS CIDOC CRM supplement
+Une seule relation existe depuis SDHSS social vers SDHSS CIDOC CRM supplement :
+-sdh-so:P64 has type of participation rdfs:subpropertyOf crm-sup:P2 has item type
+
+Il s'agit d'une erreur, sdh-so:P64 est sous-propriété de crm:P2. Après correction, SDHSS CIDOC CRM supplement peut donc être supprimé sans crainte des espaces de référence de SDHSS social.
+
+### SDHSS Higher education and education
+Aucune relation n'existe entre SDHSS soc et SDHSS Higher education. SDHSS Higher education peut être supprimé sans crainte de la liste des espaces de référence de SDHSS social.
+
+# SDHSS CIDOC CRM supplement
+
+##Compatibilité avec le CIDOC CRM 7
+L'ensemble des classes, propriétés et relations du CIDOC CRM 6.2 utilisées dans SDHSS CIDOC CRM supplement existent dans le CIDOC CRM 7.1.x., aucune modification n'est requise.
+##Compatibilité avec les autres espaces de référence :
+###CRMdig
+Une seule relation existe depuis SDHSS CIDOC CRM supplement vers CRMdig :
+-crmdig:D1 Digital Object crm-sup:P3 has digital object type (is type of) crm-sup:C7 Digital Object Type
+
+crmdig:D1 existant dans CRMdig 4.0 qui est compatible avec le CIDOC CRM 7.1.2, il suffit de mettre à jour la version de CRMdig.
+
+###CRMsci
+Une seule relation existe depuis SDHSS CIDOC CRM supplement vers CRMsci :
+- crmsci:S4 Observation crm-sup:P30 observed entity type (entity type is observed by) crm-sup:C32 Observed Entity Type
+
+crmsci:S4 existant dans CRMsci 2.0 qui est compatible avec le CIDOC CRM 7.1.2, il suffit de mettre à jour la version de CRMsci.
+###FRBRoo
+Six relations existent depuis FRBRoo vers SDHSS CIDOC CRM supplement et appartenant à l'espace de noms crm-sup :
+- frbroo:F5 Item crm-sup:P2 has item type (is item type of) crm-sup:C5 Item Type
+- frbroo:F31 Performance crm-sup:P27 has performance type (is type of) crm-sup:C29 Performance Type
+- frbroo:F18 Serial Work crm-sup:P31 has serial work type (is serial work type of) crm-sup:C33 Serial Work Type
+- frbroo:F2 Expression crm-sup:P4 has expression type (is expression type of) crm-sup:C6 Expression Type
+- frbroo:F3 Manifestation Product Type crm-sup:P5 has type of manifestation product type (is type of) crm-sup:Type of manifestation product type
+- frbroo:F4 Manifestation Singleton crm-sup:P6 has manifestation singleton type (is manifestation singleton type of) crm-sup:C10 Manifestation Singleton Type
+
+Comme nous considérons que FRBRoo n'est plus dans le domaine SDHSS, je propose de supprimer ces propriétés, cela permettrait de supprimer le FRBRoo (qui n'est pas compatible CIDOC CRM 7.1.2) des espaces de référence de SDHSS CIDOC CRM supplement. Cela ne devrait pas poser de problème dans la Toolbox, les données créées avec des classes/propriétés obsolètes sont conservées. À terme, nous allons de toute façon proposer des équivalences directement dans SDHSS.
