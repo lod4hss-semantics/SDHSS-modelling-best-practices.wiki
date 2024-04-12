@@ -40,19 +40,19 @@ Aucune relation n'existe entre SDHSS soc et SDHSS Higher education. SDHSS Higher
 
 ##Compatibilité avec le CIDOC CRM 7
 L'ensemble des classes, propriétés et relations du CIDOC CRM 6.2 utilisées dans SDHSS CIDOC CRM supplement existent dans le CIDOC CRM 7.1.x., aucune modification n'est requise.
-##Compatibilité avec les autres espaces de référence
-###CRMdig
+## Compatibilité avec les autres espaces de référence
+### CRMdig
 Une seule relation existe depuis SDHSS CIDOC CRM supplement vers CRMdig :
 -crmdig:D1 Digital Object crm-sup:P3 has digital object type (is type of) crm-sup:C7 Digital Object Type
 
 crmdig:D1 existant dans CRMdig 4.0 qui est compatible avec le CIDOC CRM 7.1.2, il suffit de mettre à jour la version de CRMdig.
 
-###CRMsci
+### CRMsci
 Une seule relation existe depuis SDHSS CIDOC CRM supplement vers CRMsci :
 - crmsci:S4 Observation crm-sup:P30 observed entity type (entity type is observed by) crm-sup:C32 Observed Entity Type
 
 crmsci:S4 existant dans CRMsci 2.0 qui est compatible avec le CIDOC CRM 7.1.2, il suffit de mettre à jour la version de CRMsci.
-###FRBRoo
+### FRBRoo
 Six relations existent depuis FRBRoo vers SDHSS CIDOC CRM supplement et appartenant à l'espace de noms crm-sup :
 - frbroo:F5 Item crm-sup:P2 has item type (is item type of) crm-sup:C5 Item Type
 - frbroo:F31 Performance crm-sup:P27 has performance type (is type of) crm-sup:C29 Performance Type
