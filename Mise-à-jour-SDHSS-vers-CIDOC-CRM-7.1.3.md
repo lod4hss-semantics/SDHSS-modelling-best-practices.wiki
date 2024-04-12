@@ -38,7 +38,7 @@ Aucune relation n'existe entre SDHSS soc et SDHSS Higher education. SDHSS Higher
 
 # SDHSS CIDOC CRM supplement
 
-##Compatibilité avec le CIDOC CRM 7
+## Compatibilité avec le CIDOC CRM 7
 L'ensemble des classes, propriétés et relations du CIDOC CRM 6.2 utilisées dans SDHSS CIDOC CRM supplement existent dans le CIDOC CRM 7.1.x., aucune modification n'est requise.
 ## Compatibilité avec les autres espaces de référence
 ### CRMdig
