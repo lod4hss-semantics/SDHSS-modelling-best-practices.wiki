@@ -33,8 +33,8 @@ Une seule relation existe depuis SDHSS social vers SDHSS CIDOC CRM supplement
 
 Il s'agit d'une erreur, sdh-so:P64 est sous-propriété de crm:P2. Après correction, SDHSS CIDOC CRM supplement peut donc être supprimé sans crainte des espaces de référence de SDHSS social.
 
-### SDHSS Higher education and education
-Aucune relation n'existe entre SDHSS soc et SDHSS Higher education. SDHSS Higher education peut être supprimé sans crainte de la liste des espaces de référence de SDHSS social.
+### SDHSS Education, Higher Education and Academies
+Aucune relation n'existe depuis SDHSS soc vers SDHSS Education. SDHSS Education peut être supprimé sans crainte de la liste des espaces de référence de SDHSS social.
 
 # SDHSS CIDOC CRM supplement
 
@@ -62,3 +62,16 @@ Six relations existent depuis FRBRoo vers SDHSS CIDOC CRM supplement et apparten
 - frbroo:F4 Manifestation Singleton [crm-sup:P6 has manifestation singleton type](https://ontome.net/ns/sdh-crm-supplement/P6) crm-sup:C10 Manifestation Singleton Type
 
 Comme nous considérons que FRBRoo n'est plus dans le domaine SDHSS, je propose de supprimer ces propriétés, cela permettrait de supprimer le FRBRoo (qui n'est pas compatible CIDOC CRM 7.1.x) des espaces de référence de SDHSS CIDOC CRM supplement. Cela ne devrait pas poser de problème dans la Toolbox, les données créées avec des classes/propriétés obsolètes sont conservées. À terme, des équivalences seront proposées directement dans SDHSS.
+
+# SDHSS Education, Higher Education and Academies 
+
+## Compatibilité avec le CIDOC CRM 7
+L'ensemble des classes, propriétés et relations du CIDOC CRM 6.2 utilisées dans SDHSS CIDOC CRM supplement existent dans le CIDOC CRM 7.1.x., aucune modification n'est requise.
+
+## Compatibilité avec les autres espaces de référence
+
+### SDHSS CIDOC CRM supplement
+Aucune relation n'existe entre SDHSS sup et SDHSS Education. SDHSS sup peut être supprimé sans crainte de la liste des espaces de référence de SDHSS social.
+
+### SDHSS Social, legal and economic life ongoing
+Quatre relations existent depuis SDHSS Education vers SDHSS Social.
