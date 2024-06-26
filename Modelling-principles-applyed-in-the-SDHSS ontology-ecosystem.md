@@ -2,7 +2,7 @@
 
 ## Properties
 
-* Pour décider de la direction des propriétés il faut prendre en compte la dépendance entre les classes. Il est préférable d'orienter la propriété depuis la classe dépendante vers la classe indépendante  
-  * Par exemple il est préférable de partir du nom d'un objet en orientant la propriété 'is appellation of' vers l'objet identifié par tel nom
-  * Pour les perdurants (temporal entities) les propriétés partiront du perdurant pour associer celui-ci aux endurants concernés
+* When deciding on the direction of properties, the dependency between classes must be taken into account. It is preferable to direct the property from the dependent class to the independent class   
+  * For example, it is preferable to start with the name of an object and direct the 'is appellation of' property towards the object identified by this name
+  * For perdurants (temporal entities), the propertiy will start from the perdurant and point to the endurants (persistent items) concerned.
  
