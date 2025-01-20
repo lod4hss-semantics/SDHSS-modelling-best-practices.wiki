@@ -1,3 +1,7 @@
 
 ### List of the SDHSS namespaces
 
+| Name          | URI           | Prefix |
+| ------------- | ------------- | ------ |
+| Semantic Data for Humanities and Social Sciences (SDHSS) | https://sdhss.org/ontology/core/ |    sdh    |
+| SDHSS CIDOC CRM Supplement | https://sdhss.org/ontology/crm-supplement/ |   crm-sup     |
