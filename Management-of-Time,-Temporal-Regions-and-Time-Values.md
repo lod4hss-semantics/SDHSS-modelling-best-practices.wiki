@@ -9,4 +9,4 @@ This is a major issue in historical research and more generally in all disciplin
 
 ### Main Issues
 
-*   sss
+*   A _Temporal Entity_ in CIDOC CRM is an observable phenomenon happening over a limited extent in time. The ontological substance of this class is therefore different than the OWL-Time specification _Temporal entity_ which is "A temporal interval or instant" and therefore corresponds to the crm:
