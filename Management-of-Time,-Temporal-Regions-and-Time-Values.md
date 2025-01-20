@@ -29,5 +29,5 @@ This is a major issue in historical research and more generally in all disciplin
     *   hasEndOn
     *   hasEndBefore
 *   sdh:C... Temporal Location instances will be identified with IRIs as they can be reused in different contexts, e.g. the 19th century, 1945, July 2003, and will provide an explicit relation to a temporal reference systems (all possible different calendars) with different properties to provide temporal definition properties in string or other formats.  
-    A temporal location is in some way similar to the crm:E54 Dimension instances, like 3 kg, just positions in refenrece spaces
+    A temporal location is in some way similar to the crm:E54 Dimension instances, like 3 kg, just positions in reference spaces
 *   We consider to use the Allen properties as declared in CIDOC CRM at crm:E2 Temporal Entity level, which is really meaningful in the sense of situationg events in relation to one another, and will also provide a 'duration' property for the events themselves (and not just their projection into time-spans).
