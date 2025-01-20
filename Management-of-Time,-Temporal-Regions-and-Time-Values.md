@@ -1,2 +1,11 @@
 
-This is a major history in historical research and more generally in all disciplines concerned with the past.
+This is a major issue in historical research and more generally in all disciplines concerned with the past.
+
+
+### References
+
+* [Time Ontology in OWL](https://www.w3.org/TR/owl-time/)
+  * Regarding the treatment of the past and different calendars / ways of defining time cf. following paper that was integrated into the W3C Time Ontology: Cox Simon J. D., « Time ontology extended for non-Gregorian calendar applications », Semantic Web 7 (2), 01.01.2016, pp. 201‑209, https://doi.org/10.3233/SW-150187.
+ 
+
+
