@@ -17,3 +17,5 @@ This is a major issue in historical research and more generally in all disciplin
 ### SDHSS Solution
 
 * We first apply the DOLCE analysis and declare crm:E52 Time-Span, time:TemporalEntity and time:TemporalPosition as regions in the temporal, conventional space. They are therefore Abstracts in the sense of DOLCE. In contrast, the crm:E2 Temporal Entity class is a DOLCE perdurant, with no correspondence in the Time Ontology.
+* We consider that temporal entities, as observable phenomena happening in time, can be certainly associated with their projection in conventional time-spans, be this crm:E52 Time-Span instances (with the projection expressed by the crm:P4 has time-span property) or time:TemporalEntity instances
+* But we also consider that as phenomena happening in time (whatever time philosophically is) these phenomena can be directly situated in relation to temporal positions, understood as equivalent to time:TemporalPosition and subclasses, i.e. as DOLCE abstracts, "the temporal location of an occurrence, whose quale is a region in the temporal space"
