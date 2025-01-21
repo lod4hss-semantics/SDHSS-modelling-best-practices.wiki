@@ -20,7 +20,7 @@ This is a major issue in historical research and more generally in all disciplin
 *   We consider that temporal entities, as observable phenomena happening in time, can be certainly associated with their projection in conventional time-spans, be this crm:E52 Time-Span instances (with the projection expressed by the crm:P4 has time-span property) or time:TemporalEntity instances
 *   But we also consider that these phenomena happening in time (whatever time philosophically is) can also be directly situated in relation to temporal positions with no need of an additional, intermediate time-span which is in fact a quality inherent to the perdurant.  
     These temporal position are equivalent to time:TemporalPosition and subclasses, i.e. they are DOLCE abstracts, "the temporal location of an occurrence, whose quale is a region in the temporal space".
-*   We therefore propose to enrich the expressivity of the CIDODC CRM ontology using new SDHSS properties that directly associate the class crm:E2 Temporal Entity with the new sdh:C... Temporal Location class:
+*   We therefore propose to enrich the expressivity of the CIDODC CRM ontology using new SDHSS properties that directly associate the class crm:E2 Temporal Entity with the new sdh:C... Temporal Position class:
     *   hasBeginningAfter
     *   hasBeginningOn
     *   hasBeginningBefore
@@ -28,6 +28,6 @@ This is a major issue in historical research and more generally in all disciplin
     *   hasEndAfter
     *   hasEndOn
     *   hasEndBefore
-*   sdh:C... Temporal Location instances will be identified with IRIs as they can be reused in different contexts, e.g. the 19th century, 1945, July 2003, and will provide an explicit relation to a temporal reference systems (all possible different calendars) with different properties to provide temporal definition properties in string or other formats.  
-    A temporal location is in some way similar to the crm:E54 Dimension instances, like 3 kg, just positions in reference spaces
+*   sdh:C... Temporal Position instances will be identified with IRIs as they can be reused in different contexts, e.g. the 19th century, 1945, July 2003, and will provide an explicit relation to a temporal reference systems (all possible different calendars) with different properties to provide temporal definition properties in string or other formats.  
+    A temporal position is in some way similar to crm:E54 Dimension instances, like 3 kg, just positions in an abstract reference space or weight.
 *   We consider to use the Allen properties as declared in CIDOC CRM at crm:E2 Temporal Entity level, which is really meaningful in the sense of situationg events in relation to one another, and will also provide a 'duration' property for the events themselves (and not just their projection into time-spans).
