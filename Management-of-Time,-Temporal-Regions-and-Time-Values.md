@@ -23,7 +23,7 @@ This is a major issue in historical research and more generally in all disciplin
 *   We therefore propose to enrich the expressivity of the CIDODC CRM ontology using new SDHSS properties that directly associate the class crm:E2 Temporal Entity with the new sdh:C... Temporal Location class:
     *   hasBeginningAfter
     *   hasBeginningOn
-    *   hasBeginningAfter
+    *   hasBeginningBefore
     *   atSomeTimeWithin
     *   hasEndAfter
     *   hasEndOn
