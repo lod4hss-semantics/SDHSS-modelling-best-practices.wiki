@@ -1,3 +1,5 @@
+[FB, 25 January 2025]
+
 This is a major issue in historical research and more generally in all disciplines concerned with the past.
 
 ### References
@@ -18,7 +20,7 @@ This is a major issue in historical research and more generally in all disciplin
 
 *   We first apply the DOLCE analysis and observe that crm:E52 Time-Span, time:TemporalEntity and time:TemporalPosition can be interpreted as being regions in the temporal, conventional space. In this case they appear to be Abstracts in the sense of DOLCE. In contrast, the crm:E2 Temporal Entity class is a DOLCE perdurant, with no correspondence in the Time Ontology.
 *   We consider that temporal entities, as observable phenomena happening in time, can be certainly associated with their projection in conventional time-spans as distinct entities —be this crm:E52 Time-Span instances (with the projection expressed by the crm:P4 has time-span property) or time:TemporalEntity instances— but again in the perspective of the analyis with DOLCE temporal locations of perdurants appear to be qualities that inhere to them. A _crm:E52 Time-Span_ as a "real time-span during which the phenomena making up the temporal entity instance were active" (cf. the scope note of the  _crm:P4 has time-span_ property, v. 7.1.3) is the extent in time occupied by and inseparable from the observed phenomenon, that can be situatied in an abstract reference temporal space : "the temporal location of an occurrence [is a quality] whose quale is a region in the temporal space". 
-*   We therefore consider that perdurants as phenomena happening in time (whatever time philosophically is) can also be directly situated in relation to temporal positions with no need of an additional, intermediate instances of the the _crm:E52 Time-Span_ class which, in this case, are qualities inherent to the perdurants. Temporal position are equivalent to instances of time:TemporalPosition and subclasses, i.e. they can be interpreted as DOLCE abstracts.
+*   We therefore regard perdurants as phenomena that occur in time (whatever time is philosophically) and possess a quality of temporal extent  that can be directly related to temporal positions in an abstract, conventional space with no need of an additional, intermediate instances of the the _crm:E52 Time-Span_ class. Temporal position are equivalent to instances of time:TemporalPosition and subclasses, i.e. they can be interpreted as DOLCE abstracts.
 *   We therefore propose to enrich the expressivity of the CIDODC CRM ontology using new SDHSS properties that directly associate the class crm:E2 Temporal Entity with the new sdh:C... Temporal Position class:
     *   hasBeginningAfter
     *   hasBeginningOn
