@@ -11,14 +11,24 @@ Une seule relation existe depuis SDHSS vers FRBRoo
 Comme nous considérons que le FRBRoo n'est plus dans le domaine SDHSS, je propose de supprimer cette relation hiérarchique, cela permettrait de supprimer le FRBRoo (qui n'est pas compatible CIDOC CRM 7.1.x) des espaces de référence de SDHSS.
 
 ### SDHSS CIDOC CRM supplement
+
+[SDHSS CIDOC CRM supplement](https://ontome.net/namespace/109)
+
 Trois relations existent depuis SDHSS vers CRM sup
 - sdh:C41 Relative Location of a Physical Thing [sdh:P16 at distance](https://ontome.net/ns/sdhss/P16) crm-sup:C13 Length
 - sdh:C52 Physical Set [sdh:P66 was or is composed of object of type](https://ontome.net/ns/sdhss/P66) crm-sup:C4 Physical Human-Made Thing Type
 - sdh:C55 Physical Human-Made Thing Classification [sdh:P73 classifies with](https://ontome.net/ns/sdhss/P73) crm-sup:C4 Physical Human-Made Thing Type
 
-Comme SDHSS est l'ontologie core du domaine SDHSS, je propose de transférer ces propriétés dans SDHSS CRM supplement, ce qui nous permettrait de supprimer ce dernier des espaces de référence de SDHSS.
+
+[proposition VA] Comme SDHSS est l'ontologie core du domaine SDHSS, je propose de transférer ces propriétés dans SDHSS CRM supplement, ce qui nous permettrait de supprimer ce dernier des espaces de référence de SDHSS.
 
 Ces modifications permettraient de ne conserver que le CIDOC CRM des espaces de référence de SDHSS et de gagner en cohérence dans la hiérarchie ontologique : CIDOC CRM > SDHSS > extensions SDHSS.
+
+[FB, 23 avril 2025] Il s'agit dans ce cas à proprement parler d'une extension du CIDOC CRM, dans le contexte certes de l'écosystème SHDSS. Du coup, ça ne pose pas de problème cette dépendance: supplement étend CRMbase et SDHSS core se réfère aux deux.
+
+
+
+
 
 # SDHSS Social, legal and economic life
 
@@ -36,7 +46,9 @@ Il s'agit d'une erreur, sdh-so:P64 est sous-propriété de crm:P2. Après correc
 ### SDHSS Education, Higher Education and Academies
 Aucune relation n'existe depuis SDHSS soc vers SDHSS Education. SDHSS Education peut être supprimé sans crainte de la liste des espaces de référence de SDHSS social.
 
-# [SDHSS CIDOC CRM supplement](https://ontome.net/namespace/109)
+# SDHSS CIDOC CRM supplement
+
+[SDHSS CIDOC CRM supplement](https://ontome.net/namespace/109)
 
 ## Compatibilité avec le CIDOC CRM 7
 L'ensemble des classes, propriétés et relations du CIDOC CRM 6.2 utilisées dans SDHSS CIDOC CRM supplement existent dans le CIDOC CRM 7.1.x., aucune modification n'est requise.
