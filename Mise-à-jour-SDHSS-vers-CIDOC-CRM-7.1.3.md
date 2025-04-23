@@ -36,7 +36,7 @@ Il s'agit d'une erreur, sdh-so:P64 est sous-propriété de crm:P2. Après correc
 ### SDHSS Education, Higher Education and Academies
 Aucune relation n'existe depuis SDHSS soc vers SDHSS Education. SDHSS Education peut être supprimé sans crainte de la liste des espaces de référence de SDHSS social.
 
-# SDHSS CIDOC CRM supplement
+# [SDHSS CIDOC CRM supplement](https://ontome.net/namespace/109)
 
 ## Compatibilité avec le CIDOC CRM 7
 L'ensemble des classes, propriétés et relations du CIDOC CRM 6.2 utilisées dans SDHSS CIDOC CRM supplement existent dans le CIDOC CRM 7.1.x., aucune modification n'est requise.
