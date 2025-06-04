@@ -2,6 +2,10 @@ Welcome to the SDHSS-modelling-best-practices wiki!
 
 <br/>
 
+for the documentation regarding the SDHSS Ontology Ecosystem as such see [the SDHSS Repository](https://github.com/Semantic-Data-for-Humanities/SDHSS)
+
+<br/>
+
 ## Table of contents
 
 [SDHSS Namespaces](SDHSS-Ecosystem-and-Namespaces)
