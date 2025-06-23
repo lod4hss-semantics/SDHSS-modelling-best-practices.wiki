@@ -6,7 +6,7 @@
 | Semantic Data for Humanities and Social Sciences (SDHSS) | https://sdhss.org/ontology/core/ | sdh |
 | SDHSS CIDOC CRM Supplement | https://sdhss.org/ontology/crm-supplement/ | crm-sup |
 | SDHSS Social Life | https://sdhss.org/ontology/social-life/| sdh-so |
-| SDHSS Source Information and Metadata | https://sdhss.org/ontology/source-inf-metadata/| sdh-inf |
+| SDHSS Source Information and Metadata | https://sdhss.org/ontology/source-information-metadata/| sdh-inf |
 | SDHSS Extension - Archaeology | https://sdhss.org/ontology/archaeology/| sdh-archaeo |
 | SDHSS Extension - Fiction | https://sdhss.org/ontology/fiction/| sdh-fic |
 | SDHSS Extension - Human Activity | https://sdhss.org/ontology/human-activity/| sdh-act |
