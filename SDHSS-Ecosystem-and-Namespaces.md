@@ -3,7 +3,7 @@
 
 | Name          | URI           | Prefix |
 | ------------- | ------------- | ------ |
-| Semantic Data for Humanities and Social Sciences (SDHSS) | https://sdhss.org/ontology/core/ | sdh |
+| Semantic Data for Humanities and Social Sciences (SDHSS) [ ou SDHSS Core ? ]| https://sdhss.org/ontology/core/ | sdh |
 | SDHSS CIDOC CRM Supplement | https://sdhss.org/ontology/crm-supplement/ | crm-sup |
 | SDHSS Social Life | https://sdhss.org/ontology/social-life/| sdh-so |
 | SDHSS Source Information and Metadata | https://sdhss.org/ontology/source-information-metadata/| sdh-inf |
