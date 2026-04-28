@@ -1,6 +1,6 @@
-[Francesco Beretta, 25 January 2025]
+[Francesco Beretta, 25 January 2025; revised 28 April 2026]
 
-This is a major issue in historical research and more generally in all disciplines concerned with the past.
+Document time is a major issue in historical research and more generally in all disciplines concerned with the past.
 
 ### References
 
@@ -11,9 +11,9 @@ This is a major issue in historical research and more generally in all disciplin
 
 ### Main Issues
 
-*   A _Temporal Entity_ in CIDOC CRM is an observable phenomenon happening over a limited extent in time. The ontological substance of this class is therefore different than the OWL-Time specification _Temporal entity_ which is "A temporal interval or instant" and therefore corresponds to the _crm:E52 Time-Span_ class.
-*   A second relevant difference and issue is that the CIDOC CRM declares the Allen properties (i.e. the relative situation of temporal entities to one another) at the level of the crm:E2 Temporal Entity class while the Time ontology declares them for the class time:ProperInterval, a subclass of time:TemporalEntity.
-*   The third issue is the explicit situation of a time-span or a temporal event (two different ontological substances) with regard to time reference systems, e.g. the Julian or Gregorian Calendar. OWL-Time combines properties declared at the level of time:TemporalEntity (:hasBeginning, :hasEnd and :hasTemporalDuration ) with those declared in relation to the time:TemporalPosition class and subclasses. The CIDOC CRM declares some properties as proper to time-spans (P81 ongoing throughout: E61 Time Primitive; P82 at some time within: E61 Time Primitive) while the definition of time primitives is declared as being outside the scope of this ontology.
+*   A _Temporal Entity_ in CIDOC CRM is an observable phenomenon happening over a limited extent in time. The ontological substance of this class is therefore different than the _Temporal entity_ in the OWL-Time W3C specification which is "A temporal interval or instant" and therefore corresponds to the _crm:E52 Time-Span_ class.
+*   A second relevant difference is that the CIDOC CRM declares the Allen properties (i.e. the relative situation of temporal entities to one another) at the level of the crm:E2 Temporal Entity class while the Time ontology declares them for the class time:ProperInterval, a subclass of time:TemporalEntity.
+*   The third observation we can make is the explicit situation of a time-span or a temporal event (two different ontological substances) with regard to time reference systems, e.g. the Julian or Gregorian Calendar. OWL-Time combines properties declared at the level of time:TemporalEntity (:hasBeginning, :hasEnd and :hasTemporalDuration ) with those declared in relation to the time:TemporalPosition class and subclasses. The CIDOC CRM declares some properties as proper to time-spans (P81 ongoing throughout: E61 Time Primitive; P82 at some time within: E61 Time Primitive) while the definition of time primitives is declared as being outside the scope of this ontology.
 *   Finally there is the issue of the time reference system (Gregorian Calendar or any other calendar as frame of the time-span declaration), not addressed in the CIDOC CRM regarding _crm:E52 Time-Span_ (or devoluted to the _crm:E61 Time Primitive_ definition in implementing projects) — and explicitely addressed at the time:TemporalPosition level with subclasses allowing to virtually cope with most situations in ancient or not standard calendars.
 
 ### SDHSS Solution
