@@ -32,7 +32,8 @@ Documenting time is a major issue in historical research and more generally in a
 
 We will first present the more complex treatment of temporal properties, then the shortcut properties allowing to directly associate crm:E2 Temporal Entity instances to time primitives
 
-
+#### More developed approach
+ 
 * We propose to enrich the expressivity of the CIDOC CRM ontology using new SDHSS properties that associate the class crm:E2 Temporal Entity with the crm:E52 Time-Span class providing a more specific and explicit meaning than the _crm:P4 has time-span_ property:
 
   * hasBeginningAfter
@@ -47,12 +48,16 @@ We will first present the more complex treatment of temporal properties, then th
 * the crm:E52 Time-Span instances as targerts of these properties will be identified with IRIs and clear definitions allowing them to be reused in different contexts.
   * e.g. we will create the 19th century, 1945, July 2003, 7 June 2005, the 4th PM hour of 25th of January 2025
   * the intendend instances are moments in conventional time spaces and therefore a dedicated property will associate the time span to a specific calendar: Gregorian, Julian, Frech revolutionary (a subclass of crm:E55 Type)
-  * it should be avoided to recreate the same time-span in the same project with a different URI. As declaratively defined time-spans these instances should be clearly identifiable.
+  * it should be avoided to recreate the same time-span in the same project with a different URI. As declaratively defined time-spans these instances should be clearly identifiable
+  * According to the scope note of the  _crm:E52 Time-Span_ class, instances of it can be also used in order to provide arbitrary, "abstract temporal extents" (according to one of the two intensions expressed in the CIDOC CRM scope note, v. 7.1.3), whose existence is independent from specific temporal phenomena but result from "a declaration of a temporal extent" and that are useful in different contexts (e.g. defining instances of the crm:E93 Presence class or the extent of a business contract, as stated in the CIDOC CRM scope note)
 * for positioning these time-spans in reference spaces of values, we can use properties already defined for the crm:E52 Time-Span class, and notably [crm:P81 ongoing throughout](https://ontome.net/property/71/namespace/188 "CIDOC CRM version 7.1.3") → [crm:E61 Time Primitive](https://ontome.net/class/335/namespace/188).
 * We create a specific subclass of crm:E61 Time Primitive: [sdh-short:C1 Standard Date-Time](https://ontome.net/class/1888), that explicitely defines the format dates should have in information systems adopting the SDHSS best practices
   * As a subclass of CRM E61 'Time Primitive', instances of this class can be used straightforwardly to provide standard datations of time spans. They can also be used as targets of shortcut properties that directly associate crm:E2 Temporal entity instances to time primitives (see below). 
 * We adopt the Allen properties as declared in CIDOC CRM at crm:E2 Temporal Entity level because they allow to easily situate events in temporal relative relation to one another
 * We will also provide a 'duration' property for the temporal phenomena themselves (and not just their projection into time-spans), given that we consider the temporal extent as being a quality that inheres to the temporal phenomena themselves
-* Instances of the _crm:E52 Time-Span_ class can be also used in order to provide arbitrary, "abstract temporal extents" (according to one of the two intensions expressed in the CIDOC CRM scope note, v. 7.1.3), whose existence is independent from specific temporal phenomena but result from "a declaration of a temporal extent", in the sense of a plan or defined rules, and that are useful in different contexts (e.g. defining instances of the crm:E93 Presence class or the extent of a business contract, as stated in the CIDOC CRM scope note)
-* SDHSS provides also shortcuts to directly express the position of temporal phenomena in relation to a standard time expression, e.g. crm:E2 Temporal Entity -> sdh-short:P1 at some time within standard time -> [sdh-short:C1 Standard Date-Time](https://ontome.net/class/1888)
+
+
+#### Shortcuts approach
+
+* SDHSS provides shortcut properties to directly express the position of temporal phenomena in relation to a standard time expression, e.g. crm:E2 Temporal Entity -> [sdh-short:P1 at some time within](https://ontome.net/property/3086/namespace/327) -> [sdh-short:C1 Standard Date-Time](https://ontome.net/class/1888)
 
