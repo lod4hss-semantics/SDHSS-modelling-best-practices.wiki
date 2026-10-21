@@ -59,5 +59,5 @@ We will first present the more complex treatment of temporal properties, then th
 
 #### Shortcuts approach
 
-* SDHSS provides shortcut properties to directly express the position of temporal phenomena in relation to a standard time expression, e.g. crm:E2 Temporal Entity -> [sdh-short:P1 at some time within](https://ontome.net/property/3086/namespace/327) -> [sdh-short:C1 Standard Date-Time](https://ontome.net/class/1888)
+* SDHSS provides shortcut properties to directly express the position of temporal phenomena in relation to a standard time expression, e.g. crm:E2 Temporal Entity -> [sdh-short:P1 at some time within](https://ontome.net/property/3086/namespace/327) -> [sdh-short:C1 Standard Date-Time](https://sdhss.org/ontology/crm-supplement/C39)
 
